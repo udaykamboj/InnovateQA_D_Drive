@@ -1,0 +1,46 @@
+{
+  "sections": {
+    "company": {
+      "title": "Company",
+      "links": [
+        { "label": "About", "href": "/about" },
+        { "label": "Events", "href": "/events" },
+        { "label": "Speakers", "href": "/speakers" },
+        { "label": "Contact", "href": "/contact" }
+      ]
+    },
+    "resources": {
+      "title": "Resources",
+      "links": [
+        { "label": "Schedule", "href": "/schedule" },
+        { "label": "Gallery", "href": "/gallery" },
+        { "label": "Blog", "href": "/blog" },
+        { "label": "FAQ", "href": "/faq" }
+      ]
+    },
+    "legal": {
+      "title": "Legal",
+      "links": [
+        { "label": "Privacy Policy", "href": "/privacy" },
+        { "label": "Terms of Service", "href": "/terms" },
+        { "label": "Code of Conduct", "href": "/code-of-conduct" }
+      ]
+    }
+  },
+  "social": [
+    { "platform": "Twitter", "icon": "twitter", "url": "https://twitter.com/innovateqa" },
+    { "platform": "LinkedIn", "icon": "linkedin", "url": "https://linkedin.com/company/innovateqa" },
+    { "platform": "GitHub", "icon": "github", "url": "https://github.com/innovateqa" }
+  ],
+  "newsletter": {
+    "title": "Stay Updated",
+    "description": "Get the latest updates on events, speakers, and quality engineering trends.",
+    "placeholder": "Enter your email",
+    "button": "Subscribe"
+  },
+  "copyright": {
+    "year": "auto",
+    "text": "Innovate QA. All rights reserved.",
+    "attribution": "Built with ❤️ by the QA community"
+  }
+}

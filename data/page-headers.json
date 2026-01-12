@@ -1,0 +1,68 @@
+{
+  "events": {
+    "badge": "Our Events",
+    "title": "Conferences & Workshops",
+    "description": "Join us for conferences, workshops, and meetups designed to inspire and deeply engage quality professionals worldwide.",
+    "cta": {
+      "primary": {
+        "text": "Register Now",
+        "href": "https://www.eventbrite.com/e/innovateqa-seattle-2025-tickets-1143506060409"
+      },
+      "secondary": {
+        "text": "View Schedule",
+        "href": "/schedule"
+      }
+    }
+  },
+  "speakers": {
+    "badge": "Expert Speakers",
+    "title": "Innovate QA Seattle Program & Speakers",
+    "description": "Learn from industry leaders and innovators from the world's top tech companies. Join us June 5, 2025 for insights, workshops, and networking.",
+    "cta": {
+      "primary": {
+        "text": "Apply to Speak",
+        "href": "/contact"
+      },
+      "secondary": {
+        "text": "View Schedule",
+        "href": "/schedule"
+      }
+    }
+  },
+  "schedule": {
+    "badge": "Event Schedule",
+    "title": "Conference Schedule",
+    "description": "Join us June 5, 2025 at undefined for three days of intensive learning, networking, and hands-on workshops with industry leaders in quality engineering.",
+    "cta": {
+      "primary": {
+        "text": "Register Now",
+        "href": "https://eventbrite.com"
+      },
+      "secondary": {
+        "text": "View Speakers",
+        "href": "/speakers"
+      }
+    }
+  },
+  "gallery": {
+    "badge": "Event Memories",
+    "title": "Photo Gallery",
+    "description": "Relive the highlights from our past conferences. See the energy, connections, and learning moments that make Innovate QA special.",
+    "showCTA": false
+  },
+  "contact": {
+    "badge": "Get in Touch",
+    "title": "Contact Us",
+    "description": "Have questions about speaking opportunities, sponsorships, or attending our events? We'd love to hear from you.",
+    "cta": {
+      "primary": {
+        "text": "View Events",
+        "href": "/events"
+      },
+      "secondary": {
+        "text": "Apply to Speak",
+        "href": "#contact-form"
+      }
+    }
+  }
+}

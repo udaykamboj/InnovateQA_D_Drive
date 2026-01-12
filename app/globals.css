@@ -1,0 +1,264 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 10%;
+
+    --primary: 270 70% 45%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 270 80% 60%;
+
+    --secondary: 270 30% 95%;
+    --secondary-foreground: 270 70% 35%;
+
+    --muted: 240 5% 96%;
+    --muted-foreground: 240 5% 45%;
+
+    --accent: 270 60% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 6% 90%;
+    --input: 240 6% 90%;
+    --ring: 270 70% 45%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --purple-deep: 270 70% 35%;
+    --purple-vibrant: 270 80% 55%;
+    --purple-light: 270 60% 92%;
+    --purple-glow: 270 100% 70%;
+
+    /* Added brand colors for CTA component */
+    --brand: 27 96% 61%;
+    --brand-foreground: 31 97% 72%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(270 80% 25%) 0%, hsl(280 70% 40%) 50%, hsl(270 60% 50%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(270 30% 98%) 100%);
+    --gradient-button: linear-gradient(135deg, hsl(270 80% 50%) 0%, hsl(280 70% 55%) 100%);
+    --gradient-accent: linear-gradient(90deg, hsl(270 70% 45%) 0%, hsl(300 60% 50%) 100%);
+
+    --shadow-soft: 0 4px 20px -2px hsl(270 60% 30% / 0.15);
+    --shadow-glow: 0 0 30px hsl(270 80% 60% / 0.3);
+    --shadow-purple-glow: 0 -16px 128px 0 hsla(270, 80%, 60%, 0.5) inset, 0 -16px 32px 0 hsla(270, 70%, 50%, 0.5) inset;
+    --shadow-card: 0 10px 40px -10px hsl(270 50% 20% / 0.2);
+
+    --font-display: var(--font-display);
+    --font-body: var(--font-body);
+
+    --sidebar-background: 270 70% 20%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 270 80% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 270 60% 30%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 270 50% 25%;
+    --sidebar-ring: 270 80% 60%;
+  }
+
+  .dark {
+    --background: 240 10% 5%;
+    --foreground: 0 0% 98%;
+
+    --card: 240 10% 8%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 10% 8%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 270 80% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 270 30% 15%;
+    --secondary-foreground: 270 60% 80%;
+
+    --muted: 240 5% 15%;
+    --muted-foreground: 240 5% 60%;
+
+    --accent: 270 70% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 5% 20%;
+    --input: 240 5% 20%;
+    --ring: 270 80% 60%;
+
+    /* Added brand colors for dark mode */
+    --brand: 31 97% 72%;
+    --brand-foreground: 27 96% 61%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(270 80% 15%) 0%, hsl(280 70% 25%) 50%, hsl(270 60% 35%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(240 10% 10%) 0%, hsl(270 20% 12%) 100%);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    @apply font-bold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-body {
+    font-family: var(--font-body);
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .gradient-button {
+    background: var(--gradient-button);
+  }
+
+  .gradient-accent {
+    background: var(--gradient-accent);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .shadow-purple-glow {
+    box-shadow: var(--shadow-purple-glow);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background: var(--gradient-accent);
+  }
+
+  /* Added delay utilities for CTA animations */
+  .delay-100 {
+    animation-delay: 100ms;
+  }
+  .delay-200 {
+    animation-delay: 200ms;
+  }
+  .delay-300 {
+    animation-delay: 300ms;
+  }
+  .delay-500 {
+    animation-delay: 500ms;
+  }
+  .delay-700 {
+    animation-delay: 700ms;
+  }
+
+  /* Added fade-top-lg utility for CTA glow effect */
+  .fade-top-lg {
+    mask-image: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 1) 8rem);
+  }
+
+  .animate-in {
+    animation-duration: 1000ms;
+    animation-fill-mode: forwards;
+    animation-timing-function: ease-out;
+  }
+}
+
+@layer components {
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+
+  .animate-slide-up {
+    animation: slide-up 0.6s ease-out forwards;
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.8s ease-out forwards;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulse-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 20px hsl(270 80% 60% / 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px hsl(270 80% 60% / 0.6);
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

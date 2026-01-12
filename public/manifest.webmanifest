@@ -1,0 +1,20 @@
+{
+  "name": "",
+  "short_name": "",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}
+{"scope":"/","start_url":"/","display":"standalone","icons":[{"sizes":"192x192","type":"image/png","src":"//img1.wsimg.com/isteam/ip/bb935004-06a8-408b-b5e5-10ba769a2415/favicon/201b344c-9b3f-42e2-b336-fbce28ad0ff6.png/:/rs=w:192,h:192,m"},{"sizes":"512x512","type":"image/png","src":"//img1.wsimg.com/isteam/ip/bb935004-06a8-408b-b5e5-10ba769a2415/favicon/201b344c-9b3f-42e2-b336-fbce28ad0ff6.png/:/rs=w:512,h:512,m"}],"name":"Innovate QA 2026 Conference","short_name":"Innovate QA 2026 Conference","theme_color":"#4b0082","background_color":"#4b0082"}

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "title": "Opening Keynote 2024",
+    "event": "Innovate QA 2024",
+    "category": "Keynote",
+    "image": "/placeholder.svg",
+    "date": "2024-06-05"
+  },
+  {
+    "id": "2",
+    "title": "Workshop Session",
+    "event": "Innovate QA 2024",
+    "category": "Workshop",
+    "image": "/placeholder.svg",
+    "date": "2024-06-05"
+  },
+  {
+    "id": "3",
+    "title": "Networking Break",
+    "event": "Innovate QA 2024",
+    "category": "Networking",
+    "image": "/placeholder.svg",
+    "date": "2024-06-05"
+  },
+  {
+    "id": "4",
+    "title": "Panel Discussion",
+    "event": "Innovate QA 2024",
+    "category": "Panel",
+    "image": "/placeholder.svg",
+    "date": "2024-06-06"
+  },
+  {
+    "id": "5",
+    "title": "Closing Ceremony",
+    "event": "Innovate QA 2024",
+    "category": "Keynote",
+    "image": "/placeholder.svg",
+    "date": "2024-06-07"
+  },
+  {
+    "id": "6",
+    "title": "Tech Talks",
+    "event": "Innovate QA 2024",
+    "category": "Technical",
+    "image": "/placeholder.svg",
+    "date": "2024-06-06"
+  }
+]

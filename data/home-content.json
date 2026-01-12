@@ -1,0 +1,76 @@
+{
+  "hero": {
+    "badge": "June 3-5, 2025 • Seattle, WA",
+    "title": "Where Quality Engineers Build the Future",
+    "subtitle": "Join 500+ engineering leaders for three days of practical, engineering-focused content on test automation, AI-driven testing, and building quality-first cultures.",
+    "cta": {
+      "primary": {
+        "text": "Get Tickets",
+        "href": "https://www.eventbrite.com/e/innovateqa-seattle-2025-tickets-1143506060409"
+      },
+      "secondary": {
+        "text": "View Schedule",
+        "href": "/schedule"
+      }
+    },
+    "countdown": {
+      "enabled": true,
+      "targetDate": "2026-01-01T00:00:00Z",
+      "title": "Next Event Begins In"
+    }
+  },
+  "features": {
+    "title": "What We Do",
+    "description": "We bring together the brightest minds in quality engineering",
+    "items": [
+      {
+        "icon": "trophy",
+        "title": "World-Class Speakers",
+        "description": "Learn from quality leaders at top tech companies like Google, Amazon, Microsoft, and Netflix"
+      },
+      {
+        "icon": "users",
+        "title": "Networking",
+        "description": "Connect with 500+ quality professionals and build lasting relationships"
+      },
+      {
+        "icon": "code",
+        "title": "Hands-On Workshops",
+        "description": "Get practical experience with cutting-edge testing tools and frameworks"
+      },
+      {
+        "icon": "rocket",
+        "title": "Innovation Track",
+        "description": "Explore AI-powered testing, chaos engineering, and next-gen automation"
+      },
+      {
+        "icon": "briefcase",
+        "title": "Career Growth",
+        "description": "Discover new opportunities and advance your quality engineering career"
+      },
+      {
+        "icon": "certificate",
+        "title": "Certification",
+        "description": "Earn professional development credits and workshop certificates"
+      },
+      {
+        "icon": "globe",
+        "title": "Global Community",
+        "description": "Join a worldwide network of quality engineering professionals"
+      },
+      {
+        "icon": "lightbulb",
+        "title": "Fresh Perspectives",
+        "description": "Challenge assumptions and discover new approaches to quality"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Transform Your Testing?",
+    "description": "Join us at Innovate QA 2025 and take your quality engineering skills to the next level.",
+    "button": {
+      "text": "Register Now",
+      "href": "https://www.eventbrite.com/e/innovateqa-seattle-2025-tickets-1143506060409"
+    }
+  }
+}

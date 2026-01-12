@@ -1,0 +1,39 @@
+[
+  {
+    "id": "1",
+    "title": "Innovate QA 2026",
+    "description": "The premier conference for Quality Professionals and Engineering Leaders who want more than theory. Unlike traditional testing conferences, we strip away the fluff and deliver practical, engineering-focused content.",
+    "date": "2026-01-01",
+    "endDate": "2026-01-03",
+    "location": "San Francisco, CA",
+    "venue": "Moscone Center",
+    "image": "/placeholder.svg",
+    "status": "upcoming",
+    "ticketUrl": "https://eventbrite.com",
+    "applyToSpeakUrl": "https://forms.google.com"
+  },
+  {
+    "id": "2",
+    "title": "Innovate QA 2025",
+    "description": "Get ready for the next chapter of quality engineering excellence. Join us for three days of immersive learning, networking, and innovation.",
+    "date": "2025-06-03",
+    "endDate": "2025-06-05",
+    "location": "Seattle, WA",
+    "venue": "Washington State Convention Center",
+    "image": "/placeholder.svg",
+    "status": "upcoming",
+    "ticketUrl": "https://www.eventbrite.com/e/innovateqa-seattle-2025-tickets-1143506060409",
+    "applyToSpeakUrl": "https://forms.google.com"
+  },
+  {
+    "id": "3",
+    "title": "Innovate QA 2024",
+    "description": "A landmark event that brought together 500+ quality professionals from around the world. Thank you for making it unforgettable!",
+    "date": "2024-06-05",
+    "endDate": "2024-06-07",
+    "location": "Austin, TX",
+    "venue": "Austin Convention Center",
+    "image": "/placeholder.svg",
+    "status": "past"
+  }
+]

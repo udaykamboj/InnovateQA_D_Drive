@@ -1,0 +1,53 @@
+{
+  "site": {
+    "name": "Innovate QA",
+    "tagline": "Where Quality Engineers Build the Future",
+    "description": "The premier conference for Quality Professionals and Engineering Leaders",
+    "url": "https://innovateqa.com",
+    "logo": {
+      "text": "I",
+      "alt": "Innovate QA Logo"
+    }
+  },
+  "contact": {
+    "email": "info@innovateqa.com",
+    "phone": "+1 (555) 123-4567",
+    "social": {
+      "twitter": "https://twitter.com/innovateqa",
+      "linkedin": "https://linkedin.com/company/innovateqa",
+      "github": "https://github.com/innovateqa"
+    }
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Events",
+      "href": "/events"
+    },
+    {
+      "label": "Speakers",
+      "href": "/speakers"
+    },
+    {
+      "label": "Schedule",
+      "href": "/schedule"
+    },
+    {
+      "label": "Gallery",
+      "href": "/gallery"
+    }
+  ],
+  "cta": {
+    "primary": {
+      "text": "Contact",
+      "href": "/contact"
+    },
+    "secondary": {
+      "text": "Admin",
+      "href": "/admin"
+    }
+  }
+}

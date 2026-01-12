@@ -1,0 +1,82 @@
+{
+  "introduction": {
+    "title": "Get in Touch",
+    "description": "Whether you're interested in speaking at our events, sponsoring, or just want to learn more, we'd love to hear from you."
+  },
+  "form": {
+    "fields": [
+      {
+        "id": "name",
+        "label": "Name",
+        "type": "text",
+        "placeholder": "Your name",
+        "required": true
+      },
+      {
+        "id": "email",
+        "label": "Email",
+        "type": "email",
+        "placeholder": "your@email.com",
+        "required": true
+      },
+      {
+        "id": "subject",
+        "label": "Subject",
+        "type": "text",
+        "placeholder": "What's this about?",
+        "required": true
+      },
+      {
+        "id": "message",
+        "label": "Message",
+        "type": "textarea",
+        "placeholder": "Tell us more...",
+        "required": true,
+        "rows": 5
+      }
+    ],
+    "submitButton": "Send Message",
+    "successMessage": "Thank you! We'll get back to you soon.",
+    "errorMessage": "Oops! Something went wrong. Please try again."
+  },
+  "info": [
+    {
+      "icon": "mail",
+      "label": "Email",
+      "value": "info@innovateqa.com",
+      "href": "mailto:info@innovateqa.com"
+    },
+    {
+      "icon": "phone",
+      "label": "Phone",
+      "value": "+1 (555) 123-4567",
+      "href": "tel:+15551234567"
+    },
+    {
+      "icon": "map-pin",
+      "label": "Location",
+      "value": "Seattle, WA",
+      "href": null
+    }
+  ],
+  "social": {
+    "title": "Follow Us",
+    "links": [
+      {
+        "platform": "Twitter",
+        "icon": "twitter",
+        "url": "https://twitter.com/innovateqa"
+      },
+      {
+        "platform": "LinkedIn",
+        "icon": "linkedin",
+        "url": "https://linkedin.com/company/innovateqa"
+      },
+      {
+        "platform": "GitHub",
+        "icon": "github",
+        "url": "https://github.com/innovateqa"
+      }
+    ]
+  }
+}
